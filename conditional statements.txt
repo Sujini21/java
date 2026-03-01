@@ -1,0 +1,205 @@
+1.Print Many Hello World 
+public class Main{
+public static void main(String args[]){
+int i=1;
+while(i<=1000){
+System.out.println("Hello World");
+i++;}}}
+2.Divide the apples - 2 
+import java.util.Scanner;
+public class Main{
+     public static void main(String args[]){
+             Scanner input=new Scanner(System.in);
+             int n=input.nextInt();
+             int k=input.nextInt();
+             System.out.println(k%n);
+    }
+}
+
+3.Fever problem
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int T = sc.nextInt();  
+        for (int i = 0; i < T; i++) {
+            int X = sc.nextInt(); 
+            if (X > 98) {
+                System.out.println("YES");
+            } else {
+                System.out.println("NO");
+            }
+        }
+    }
+}
+4.Lunchtime
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int t = sc.nextInt();
+        for (int i = 0; i < t; i++) {
+            int X = sc.nextInt();
+            if (X >= 1 && X <= 4) {
+                System.out.println("YES");
+            } else {
+                System.out.println("NO");
+            }
+        }
+    }
+}
+
+5.Is it hot or cold 
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        int K = scanner.nextInt();
+        for (int i = 1; i <= K; i++) {
+            int T = scanner.nextInt();
+            if (T> 20) {
+                System.out.println("HOT");
+            } else {
+                System.out.println("COLD");
+            }
+        }
+
+    }
+}
+6.Discount 
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int T = sc.nextInt(); 
+
+        for (int i = 0; i < T; i++) {
+            int discount = sc.nextInt();
+            int sellingPrice = 100;
+            int M= sellingPrice - discount;
+            System.out.println(M);
+        }
+
+        
+    }
+}
+7.Battery Low
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int T = sc.nextInt();
+        for (int i = 0; i < T; i++) {
+        int x = sc.nextInt();
+            if (x <= 15) {
+                System.out.println("Yes");
+            } else {
+                System.out.println("No");
+            }
+        }
+
+    }
+}
+
+LOOPS
+1.Water Consumption
+import java.util.Scanner;
+public class Main {
+     public static void main(String[] args) {
+          Scanner sc=new Scanner(System.in);
+          int T=sc.nextInt();
+          for(int i=0;i<T;i++) {
+                int x=sc.nextInt();
+                if(x>=2000) {
+                   System.out.println("YES");
+                } else {
+                      System.out.println("NO");
+                }
+          }
+     }
+}
+2.Nno negative product
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        int T = sc.nextInt(); 
+        for(int t = 0; t < T; t++) {
+
+            int n = sc.nextInt();
+            int neg = 0;
+            int zero = 0;
+
+            for(int i = 0; i < n; i++) {
+                int x = sc.nextInt();
+
+                if(x == 0) zero++;
+                if(x < 0) neg++;
+            }
+
+            if(zero > 0) {
+                System.out.println(0);
+            } 
+            else if(neg % 2 == 0) {
+                System.out.println(0);
+            } 
+            else {
+                System.out.println(1);
+            }
+        }
+    }
+}
+
+
+ARRAYS
+1.Solve The Case
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int t = sc.nextInt(); 
+        for(int k = 0; k < t; k++) {
+            int n = sc.nextInt();
+            int arr[] = new int[n];
+            for(int i = 0; i < n; i++){
+                arr[i] = sc.nextInt();
+            }
+            for(int i = 0; i < n; i++){
+                boolean isDuplicate = false;
+                for(int j = 0; j < i; j++){
+                    if(arr[i] == arr[j]){
+                        isDuplicate = true;
+                        break;
+                    }
+                }
+                if(!isDuplicate){
+                    System.out.print(arr[i] + " ");
+                }
+            }
+
+            System.out.println();
+        }
+    }
+}
+2.Multiply the Array 
+
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int X= sc.nextInt();  
+        for (int t = 0; t < X; t++) {
+            int N = sc.nextInt(); 
+            long product = 1;     
+            for (int i = 0; i < N; i++) {
+                int num = sc.nextInt();
+                product = product * num;
+            }
+            System.out.println(product);
+        }
+    }
+}
